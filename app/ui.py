@@ -1,4 +1,10 @@
+import sys
+from pathlib import Path
+
 import streamlit as st
+
+# Make the repository root importable
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from app.llm_client import generate_response
 from app.validators import validate_response
